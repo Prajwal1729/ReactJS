@@ -1,0 +1,227 @@
+{
+    "status": "ok",
+    "totalResults": 35,
+    "articles": [
+        {
+            "source": {
+                "id": null,
+                "name": "Investor's Business Daily"
+            },
+            "author": null,
+            "title": "Futures: Alibaba Hits Nvidia, AI. Why It's Not DeepSeek 2.0. - Investor's Business Daily",
+            "description": "The major indexes gave up weekly gains heading into the Labor Day weekend.",
+            "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-alibaba-news-nvidia-ai-stocks-deepseek/",
+            "urlToImage": "https://www.investors.com/wp-content/uploads/2025/04/Stock-bullsmoke-genAI-01-adobe.jpg",
+            "publishedAt": "2025-08-30T03:35:00Z",
+            "content": "Information in Investors Business Daily is for informational and educational purposes only and should not be construed as an offer, recommendation, solicitation, or rating to buy or sell securities. … [+1064 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Newsnationnow.com"
+            },
+            "author": "Ashley N. Soriano",
+            "title": "Eggs recalled after 100 people fall ill in 14 states - NewsNation",
+            "description": "The outbreak has impacted 14 states, according to the Centers for Disease Control and Prevention.",
+            "url": "https://www.newsnationnow.com/us-news/recalls/salmonella-outbreak-recalled-eggs-95-people-sick/",
+            "urlToImage": "https://www.newsnationnow.com/wp-content/uploads/sites/108/2025/03/egg_prices_AP25038628858987-1.jpg?w=1280",
+            "publishedAt": "2025-08-29T23:08:21Z",
+            "content": "(NewsNation) The Centers for Disease Control and Prevention has declared a salmonella outbreak after 95 people became ill from eating cage-free eggs distributed in California and Nevada.\r\nThe Food an… [+1959 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Newsday"
+            },
+            "author": "Lisa L. Colangelo",
+            "title": "CVS requiring prescriptions for COVID vaccines - Newsday",
+            "description": "In 14 states, including New York, it would administer vaccines to patients \"if they present an authorized prescriber's prescription.\"",
+            "url": "https://www.newsday.com/news/health/coronavirus/cvs-covid-shots-afi45fqt",
+            "urlToImage": "https://cdn.newsday.com/ace/c:NGE2MGI4MGItZWRkMi00:MTVlZjE1M2YtNmU5Ny00/landscape/1280",
+            "publishedAt": "2025-08-29T22:52:30Z",
+            "content": "New Yorkers who want to get the updated COVID-19 vaccine will need a prescription to get one at CVS pharmacies, officials said Friday.\r\nThe vaccines are expected to be delivered to pharmacies on Long… [+2653 chars]"
+        },
+        {
+            "source": {
+                "id": "cbs-news",
+                "name": "CBS News"
+            },
+            "author": null,
+            "title": "Spirit Airlines declares bankruptcy for second time in less than a year - CBS News",
+            "description": "Spirit Airlines again filed for bankruptcy protection from its debts only months after emerging from Chapter 11.",
+            "url": "https://www.cbsnews.com/news/spirit-airlines-bankruptcy-second-time/",
+            "urlToImage": "https://assets3.cbsnewsstatic.com/hub/i/r/2025/08/29/192fe889-f9c9-4690-9372-6c6d8da1474d/thumbnail/1200x630/b0b8d4cedc63d8e54eb2016b19ec1a4b/gettyimages-2230296812.jpg",
+            "publishedAt": "2025-08-29T21:52:00Z",
+            "content": "Budget carrier Spirit Airlines said Friday that it has filed for bankruptcy protection only months after emerging from a Chapter 11 reorganization.\r\nThe no-frills airline said it intends to conduct b… [+3100 chars]"
+        },
+        {
+            "source": {
+                "id": "nbc-news",
+                "name": "NBC News"
+            },
+            "author": "Berkeley Lovelace Jr.",
+            "title": "Delayed vaccine meeting, shifting policies make it difficult for people to get Covid shot at pharmacies - NBC News",
+            "description": "A delayed advisory panel meeting and shifting vaccine policies under RFK Jr. are making it difficult for people to get updated Covid shots.",
+            "url": "https://www.nbcnews.com/health/health-news/delayed-vaccine-meeting-shifting-policies-make-difficult-people-get-co-rcna228055",
+            "urlToImage": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2025-08/250829-covid-vaccine-aa-417-91db6d.jpg",
+            "publishedAt": "2025-08-29T21:28:21Z",
+            "content": "A delayed advisory panel meeting and shifting vaccine policies under Health Secretary Robert F. Kennedy Jr. are making it difficult for people to get updated Covid shots. \r\nThe Centers for Disease Co… [+5506 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Investor's Business Daily"
+            },
+            "author": null,
+            "title": "Tesla Rival BYD's Earnings Tumble 30%, Far Below Views - Investor's Business Daily",
+            "description": "It was BYD's first year-over-year decline since Q1 2022.",
+            "url": "https://www.investors.com/news/tesla-rival-byd-earnings/",
+            "urlToImage": "https://www.investors.com/wp-content/uploads/2024/09/Stock-BYD-aotta3-01-shutt.jpg",
+            "publishedAt": "2025-08-29T21:11:00Z",
+            "content": "Information in Investors Business Daily is for informational and educational purposes only and should not be construed as an offer, recommendation, solicitation, or rating to buy or sell securities. … [+1064 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Investor's Business Daily"
+            },
+            "author": null,
+            "title": "Alibaba, Stock Of The Day, Surges Above Buy Point After Earnings, AI Chip Report - Investor's Business Daily",
+            "description": "Alibaba reportedly aims to offer an alternative to Nvidia in China.",
+            "url": "https://www.investors.com/research/ibd-stock-of-the-day/alibaba-stock-baba-news-earnings-nvidia-2025/",
+            "urlToImage": "https://www.investors.com/wp-content/uploads/2025/08/sotd-for-08-29-2025-desktop-2.png",
+            "publishedAt": "2025-08-29T20:46:00Z",
+            "content": "Information in Investors Business Daily is for informational and educational purposes only and should not be construed as an offer, recommendation, solicitation, or rating to buy or sell securities. … [+1064 chars]"
+        },
+        {
+            "source": {
+                "id": "bloomberg",
+                "name": "Bloomberg"
+            },
+            "author": "Isabelle Lee, Denitsa Tsekova",
+            "title": "Wall Street’s Momentum Train Hits Full Speed Into September - Bloomberg.com",
+            "description": "Even after Friday’s stock dip, Wall Street’s risk-on momentum train is barreling into September at full steam — and few investors are showing signs of hesitation.",
+            "url": "https://www.bloomberg.com/news/articles/2025-08-29/wall-street-s-momentum-train-hits-full-speed-into-september",
+            "urlToImage": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/ixHee_tppobg/v0/1200x800.jpg",
+            "publishedAt": "2025-08-29T20:40:46Z",
+            "content": "Even after Fridays stock dip, Wall Streets risk-on momentum train is barreling into September at full steam and few investors are showing signs of hesitation.\r\nMarkets barely flinched this week despi… [+295 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Simple Flying"
+            },
+            "author": "Luke Bodell",
+            "title": "United ERJ Pilots Declare Emergency After Encountering Severe Turbulence Over Texas - Simple Flying",
+            "description": "Two passengers suffered non-threatening injuries during the sudden plunge.",
+            "url": "https://simpleflying.com/united-erj-emergency-severe-turbulence-texas/",
+            "urlToImage": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2024/03/united-express-e175-2.jpg?w=1600&h=900&fit=crop",
+            "publishedAt": "2025-08-29T17:55:00Z",
+            "content": "A United Express flight from Aspen to Houston ran into severe turbulence while flying over Texas. Flight data shows the plane dropped 4,000 ft in less than a minute before stabilizing. \r\nThe pilots d… [+4301 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Daily Beast"
+            },
+            "author": "Harry Thompson",
+            "title": "Cracker Barrel Did More Than Just Ditch Its Logo After MAGA Meltdown - The Daily Beast",
+            "description": "The brand made another quiet move after pulling back from its planned rebrand, saying it promised to “listen” to customers.",
+            "url": "https://www.thedailybeast.com/cracker-barrel-did-more-than-just-ditch-logo-after-maga-meltdown/",
+            "urlToImage": "https://www.thedailybeast.com/resizer/v2/XKLRK4KDLFFCFEYWAAQHATPJBI.jpg?smart=true&auth=3ee9bd1c00008a5db57f76ab54c3336cb38cc48ad865350755ee3c6cf2ef762e&width=1200&height=630",
+            "publishedAt": "2025-08-29T17:50:00Z",
+            "content": "Cracker Barrel didnt stop at just bringing back its old logo after MAGA raged over its woke new redesign.\r\nThe Pride and DEI sections of the Tennessee-based restaurant chains website have also quietl… [+3230 chars]"
+        },
+        {
+            "source": {
+                "id": "associated-press",
+                "name": "Associated Press"
+            },
+            "author": "JoNel Aleccia",
+            "title": "More companies pull thousands of packages of shrimp for potential radioactive contamination - AP News",
+            "description": "More companies are recalling tens of thousands of packages of imported shrimp that may contain radioactive contamination. AquaStar USA Corp of Seattle is recalling packages of refrigerated cocktail shrimp sold at Walmart and medium peeled, tail-off shrimp sol…",
+            "url": "https://apnews.com/article/frozen-shrimp-radioactive-cesium137-0c1b4f0cccc2289182c96c2679eb4353",
+            "urlToImage": "https://dims.apnews.com/dims4/default/8155d88/2147483647/strip/true/crop/1582x890+157+0/resize/1440x810!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fad%2F2f%2F0f8b82a9ac58408afe550ccf86b7%2F45f10eb5febb45d58f841041ff26b886",
+            "publishedAt": "2025-08-29T17:12:00Z",
+            "content": "More companies are recalling tens of thousands of packages of imported shrimp sold at Walmart, Kroger and other U.S. stores because they may contain radioactive contamination, according to federal no… [+3489 chars]"
+        },
+        {
+            "source": {
+                "id": "abc-news",
+                "name": "ABC News"
+            },
+            "author": "ABC News",
+            "title": "Powerball jackpot hits $1B for Labor Day weekend drawing - ABC News",
+            "description": null,
+            "url": "https://abcnews.go.com/US/powerball-jackpot-hits-1b-labor-day-weekend-drawing/story?id\\\\u003d125093104",
+            "urlToImage": null,
+            "publishedAt": "2025-08-29T16:52:30Z",
+            "content": null
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Yahoo Entertainment"
+            },
+            "author": "Anusuya Lahiri",
+            "title": "Marvell Stock Plunges As Wall Street Warns Of Limited Near-Term Growth Prospects - Yahoo Finance",
+            "description": "Marvell Technology (NASDAQ:MRVL) shares tumbled Friday after the chipmaker’s upbeat second-quarter results were overshadowed by underwhelming third-quarter...",
+            "url": "https://finance.yahoo.com/news/marvell-stock-plunges-wall-street-161133791.html",
+            "urlToImage": "https://media.zenfs.com/en/Benzinga/5450e6bfe7b28ba4a755de6622868e0a",
+            "publishedAt": "2025-08-29T16:11:33Z",
+            "content": "Marvell Technology (NASDAQ:MRVL) shares tumbled Friday after the chipmakers upbeat second-quarter results were overshadowed by underwhelming third-quarter guidance, prompting Wall Street to trim price targets. The stock fell nearly 10% in after-hours trading."
+        },
+        {
+            "source": {
+                "id": "ars-technica",
+                "name": "Ars Technica"
+            },
+            "author": "Eric Berger",
+            "title": "Starship’s heat shield appears to have performed quite well in test - Ars Technica",
+            "description": "“The latest upgrades are looking good!”…",
+            "url": "https://arstechnica.com/space/2025/08/spacex-got-good-heat-shield-data-for-starship-so-what-comes-next/",
+            "urlToImage": "https://cdn.arstechnica.net/wp-content/uploads/2025/08/starship-1152x648.jpg",
+            "publishedAt": "2025-08-29T16:10:39Z",
+            "content": null
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Investor's Business Daily"
+            },
+            "author": null,
+            "title": "Celsius Stock Gains More Energy With This $585 Million Deal - Investor's Business Daily",
+            "description": "Celsius stock jumped Friday and is on pace for the highest close in 14 months after the company announced a new deal with PepsiCo.",
+            "url": "https://www.investors.com/news/celsius-stock-celh-pepsico-rockstar/",
+            "urlToImage": "https://www.investors.com/wp-content/uploads/2025/08/Stock-Celcius-cans-adobe.jpg",
+            "publishedAt": "2025-08-29T16:04:00Z",
+            "content": "Information in Investors Business Daily is for informational and educational purposes only and should not be construed as an offer, recommendation, solicitation, or rating to buy or sell securities. … [+1064 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Investor's Business Daily"
+            },
+            "author": null,
+            "title": "Nvidia Breaks Key Level As Alibaba Makes AI Chip; Is Nvidia A Buy Or Sell Now? - Investor's Business Daily",
+            "description": "Nvidia stock is below its 21-day moving average after reports that China's Alibaba had made an AI chip that is an improvement on its earlier versions.",
+            "url": "https://www.investors.com/research/nvidia-nvda-stock-buy-or-sell-now-2/",
+            "urlToImage": "https://www.investors.com/wp-content/uploads/2025/06/Stock-Nvidia-stonebuilding-01-adobe.jpg",
+            "publishedAt": "2025-08-29T16:01:00Z",
+            "content": "Information in Investors Business Daily is for informational and educational purposes only and should not be construed as an offer, recommendation, solicitation, or rating to buy or sell securities. … [+1064 chars]"
+        },
+        {
+            "source": {
+                "id": "the-washington-post",
+                "name": "The Washington Post"
+            },
+            "author": "Trisha Thadani, Faiz Siddiqui",
+            "title": "Tesla said it didn’t have key data in a fatal crash. Then a hacker found it. - The Washington Post",
+            "description": "The key evidence was presented last month to a jury, which found the company partially liable for the 2019 crash in Key Largo, Florida.",
+            "url": "https://www.washingtonpost.com/technology/2025/08/29/tesla-autopilot-crashes-evidence-testimony-wrongful-death/",
+            "urlToImage": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://arc-anglerfish-washpost-prod-washpost.s3.amazonaws.com/public/KQONKZ5KDNA3OMK2AVFOREBGPE_size-normalized.JPG&w=1440",
+            "publishedAt": "2025-08-29T14:36:41Z",
+            "content": "Years after a Tesla driver using Autopilot plowed into a young Florida couple in 2019, crucial electronic data detailing how the fatal wreck unfolded was missing. The information was key for a wrongf… [+122 chars]"
+        }
+    ]
+}
